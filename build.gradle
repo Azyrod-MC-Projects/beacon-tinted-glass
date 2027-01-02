@@ -3,17 +3,11 @@ plugins {
     id 'maven-publish'
 }
 
-version = project.mod_version
+version = "${project.mod_version}-${project.minecraft_version}"
 group = project.maven_group
 
 base {
     archivesName = project.archives_base_name
-}
-
-fabricApi {
-    configureDataGeneration {
-        client = true
-    }
 }
 
 repositories {
@@ -27,8 +21,8 @@ repositories {
         url = "https://maven.terraformersmc.com/"
     }
     maven {
-        name 'Xander Maven'
-        url 'https://maven.isxander.dev/releases'
+        name = "Xander Maven"
+        url = "https://maven.isxander.dev/releases"
     }
 }
 
@@ -37,8 +31,8 @@ dependencies {
     minecraft "com.mojang:minecraft:${project.minecraft_version}"
     implementation "net.fabricmc:fabric-loader:${project.loader_version}"
 
-    implementation("com.terraformersmc:modmenu:${project.modmenu_version}")
-    compileOnly("dev.isxander:yet-another-config-lib:${project.yacl_version}")
+    implementation "dev.isxander:yet-another-config-lib:${project.yacl_version}"
+    compileOnly "com.terraformersmc:modmenu:${project.modmenu_version}"
 }
 
 processResources {

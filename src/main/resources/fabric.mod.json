@@ -5,6 +5,7 @@
   "name": "Beacon Tinted Glass",
   "description": "Allows players to hide the beacon beam with tinted glass",
   "authors": ["Azyrod"],
+  "contributors": [],
   "contact": {
     "homepage": "https://modrinth.com/mod/beacon-tinted-glass",
     "sources": "https://github.com/Azyrod-MC-Projects/beacon-tinted-glass",
@@ -25,8 +26,12 @@
     "beacon_tinted_glass.mixins.json"
   ],
   "depends": {
-    "minecraft": "~${minecraft_version}",
     "fabricloader": ">=${loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=25",
     "yet_another_config_lib_v3": "^${yacl_version}"
+  },
+  "suggests": {
+    "modmenu": "*"
   }
 }
